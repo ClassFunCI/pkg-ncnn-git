@@ -14,7 +14,7 @@ makedepends=('git' 'cmake' 'vulkan-icd-loader' 'protobuf' 'vulkan-headers')
 optdepends=('protobuf: for onnx2ncnn')
 conflicts=('ncnn')
 provides=('ncnn')
-arch=('i686' 'x86_64')
+arch=('aarch64')
 source=("git+https://github.com/Tencent/ncnn.git"
         "git+https://github.com/KhronosGroup/glslang"
         "git+https://github.com/pybind/pybind11")
